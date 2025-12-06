@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# local cache from this CLI
+cache.json
+
+# Env
+.env
+
+# Editor
+.vscode/
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Lockfiles (optional to ignore; repo currently contains pnpm-lock.yaml)
+# package-lock.json
+# pnpm-lock.yaml
